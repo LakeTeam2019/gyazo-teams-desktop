@@ -62,3 +62,4 @@ Set the capture hotkey on day one and use it until it is muscle memory. Also swi
 Gyazo is a trademark of its respective owner. Gyazo Teams Desktop is referenced here for identification only, and screenshots shown on this page are illustrative.
 
 <!-- m:50da1674e8 -->
+
